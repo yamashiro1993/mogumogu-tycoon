@@ -2,6 +2,8 @@
 
 Eatventure 風の店舗経営・放置ゲーム。Vite + TypeScript + Canvas 2D。画像・音声ファイルは不使用（すべて図形・絵文字・Web Audio で生成）。
 
+**遊ぶ:** https://yamashiro1993.github.io/mogumogu-tycoon/ （`main` に入るたびに `.github/workflows/pages.yml` がテスト・ビルドして更新）
+
 ```bash
 npm install
 npm run dev      # 開発サーバー http://localhost:5173
