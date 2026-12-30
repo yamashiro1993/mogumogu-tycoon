@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>もぐもぐタイクーン</title>
+<meta name="claude:search" content="Eatventure風の放置系・店舗経営タイクーンゲーム。レモネードスタンドから寿司レストラン、宇宙食堂まで10店舗を育てる。料理のレベルアップ、スタッフ雇用、装備ガチャ、フィーバー、VIP客、オフライン収益、転生と永続パーク、デイリーミッション、実績、ペット、料理図鑑、チャレンジ営業、常連客、店内イベント、内装つき。日本語のアイドルゲーム。An idle restaurant tycoon game played in the browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffb52e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+<body>
+<div id="app">
+  <main id="stage">
+    <canvas id="cv" aria-label="お店の様子"></canvas>
+    <header id="hud">
+      <div class="pill money" id="money"><i class="coin"></i><div><b id="moneyV">0</b><small id="rate"></small></div></div>
+      <div class="pill gem" id="gem"><i class="gemi"></i><b id="gemV">0</b></div>
+      <button class="round" id="btnMute" aria-label="音のオン・オフ"></button>
+      <button class="round" id="btnSet" aria-label="設定">⚙️</button>
+    </header>
+    <button id="stagePill" aria-label="店舗マップを開く"><span id="stageName"></span><span class="bar"><i id="stageBar"></i></span><span id="stagePct"></span></button>
+    <div id="floaters">
+      <button id="fever" aria-label="フィーバー"><span class="ic">🔥</span><small id="feverT"></small></button>
+      <button id="gift" aria-label="無料の木箱"><span class="ic">🎁</span><small id="giftT"></small></button>
+    </div>
+    <button id="chalHud" hidden aria-label="チャレンジをやめる"><b id="chalT"></b><span id="chalS"></span><em id="chalG"></em></button>
+    <div id="toasts" aria-live="polite"></div>
+    <div id="coach" hidden></div>
+    <button id="move" hidden><span>🚚</span> リニューアル移転！</button>
+    <div id="pop" hidden></div>
+    <div id="feverBanner" hidden>フィーバー！ 売上2倍</div>
+  </main>
+  <section id="side" aria-label="メニュー"><div id="panelHead"></div><div id="panel"></div></section>
+  <nav id="nav"></nav>
+</div>
+<div id="modal" hidden></div>
+<div id="wipe" hidden><span>🚚</span></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
